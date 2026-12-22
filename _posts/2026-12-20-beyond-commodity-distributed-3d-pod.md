@@ -2,6 +2,7 @@
 title: "Beyond Commodity: Why Open-Source Commercial Toolchangers Unlock Prosumer Print-on-Demand"
 date: 2026-12-21
 author: Jeff Barrows
+cover: /assets/images/Pasted_image_20261221212935.png
 tags:
   - print-on-demand
   - creator-economy
